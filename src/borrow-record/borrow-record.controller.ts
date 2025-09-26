@@ -20,7 +20,7 @@ export class BorrowRecordController {
   constructor(private readonly borrowRecordService: BorrowRecordService) {}
 
   @Get()
-  async getAllBooks(
+  async getBorrowRecord(
     @Query('page') page = 1,
     @Query('limit') limit = 10,
     @Query('sort') sort?: string,
