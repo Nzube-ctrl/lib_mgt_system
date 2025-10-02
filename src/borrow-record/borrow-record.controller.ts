@@ -51,7 +51,7 @@ export class BorrowRecordController {
   @UseGuards(JwtAuthGuard, RolesGuard)
   @Post('return/:bookId')
   async returnBook(@Req() req, @Param('bookId') bookId: string) {
-    return this.borrowRecordService.returnBook(req.user.id, bookId);
+    return this.borrowRecordService.returnBook(req.user.userId, bookId);
   }
 
   @Roles(Role.MEMBER)
